@@ -1,0 +1,20 @@
+{
+  "name": "official-core",
+  "version": "0.1.0",
+  "description": "Official core plugin — shared connectors and sample skills for Astra Studio.",
+  "author": {
+    "name": "Astra Studio",
+    "url": "https://github.com/VanLengs"
+  },
+  "keywords": ["official", "core", "sample"],
+  "dependencies": [],
+  "requires_mcp": [],
+  "permissions": [],
+  "config_schema": {},
+  "skills": "skills/",
+  "x-astra": {
+    "type": "domain-skill",
+    "role": "core",
+    "collection": "astra-plugins-official"
+  }
+}
